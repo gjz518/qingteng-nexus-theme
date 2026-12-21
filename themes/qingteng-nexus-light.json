@@ -1,0 +1,62 @@
+{
+  "id": "qingteng-nexus-light",
+  "label": "青藤 · Qingteng Nexus",
+  "mode": "light",
+  "seeds": {
+    "background": "#F4F7FC",
+    "foreground": "#0B1224",
+    "primary": "#067498",
+    "primaryForeground": "#FFFFFF",
+    "codeForeground": "#067498",
+    "sidebar": "#EBF1FA",
+    "card": "#FFFFFF",
+    "homeGlow": "#00C8E61F",
+    "border": "#0E749022",
+    "cardBorder": "#7C3AED22",
+    "link": "#7C3AED",
+    "success": "#047857",
+    "warning": "#B45309",
+    "error": "#BE185D",
+    "sidebarStrong": "#DFE8F5",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#0891B248",
+    "cardBorderStrong": "#7C3AED48"
+  },
+  "syntax": {
+    "comment": "#5D6F8A",
+    "punctuation": "#475569",
+    "property": "#0369A1",
+    "deleted": "#BE185D",
+    "inserted": "#047857",
+    "tag": "#067498",
+    "constant": "#B45309",
+    "number": "#C2410C",
+    "string": "#047857",
+    "attrName": "#7C3AED",
+    "builtin": "#0284C7",
+    "operator": "#4F46E5",
+    "variable": "#0F172A",
+    "attrValue": "#047857",
+    "keyword": "#7C3AED",
+    "function": "#067498",
+    "className": "#BE185D",
+    "regex": "#B45309"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-light.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-light.svg",
+      "rendering": "auto",
+      "opacity": 0.92
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-light.svg",
+      "rendering": "auto",
+      "opacity": 0.85
+    }
+  }
+}

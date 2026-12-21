@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="chatCyanL" cx="14%" cy="12%" r="48%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.025" />
+      <stop offset="100%" stop-color="#F4F7FC" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="chatVioletL" cx="88%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.09" />
+      <stop offset="55%" stop-color="#EC4899" stop-opacity="0.025" />
+      <stop offset="100%" stop-color="#F4F7FC" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="chatJadeL" cx="16%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#F4F7FC" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="chatGoldL" cx="84%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#F4F7FC" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="chatGridL" width="48" height="48" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="48" stroke="#0891B2" stroke-opacity="0.042" stroke-width="1" />
+      <line x1="0" y1="0" x2="48" y2="0" stroke="#7C3AED" stroke-opacity="0.042" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <style>
+    .float-a {
+      animation: floatA 20s ease-in-out infinite;
+    }
+    .float-b {
+      animation: floatB 26s ease-in-out infinite;
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.3; }
+      50% { transform: translate(10px, -14px); opacity: 0.65; }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.25; }
+      50% { transform: translate(-12px, 12px); opacity: 0.6; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .float-a, .float-b {
+        animation: none;
+      }
+    }
+  </style>
+
+  <rect width="1600" height="1000" fill="#F4F7FC" />
+  <rect width="1600" height="1000" fill="url(#chatGridL)" />
+  <rect width="1600" height="1000" fill="url(#chatCyanL)" />
+  <rect width="1600" height="1000" fill="url(#chatVioletL)" />
+  <rect width="1600" height="1000" fill="url(#chatJadeL)" />
+  <rect width="1600" height="1000" fill="url(#chatGoldL)" />
+
+  <g fill="none" stroke-width="1">
+    <circle cx="1510" cy="120" r="290" stroke="#0891B2" stroke-opacity="0.075" stroke-dasharray="10 20" />
+    <circle cx="90" cy="900" r="260" stroke="#7C3AED" stroke-opacity="0.075" stroke-dasharray="8 22" />
+  </g>
+
+  <g>
+    <circle cx="150" cy="210" r="1.6" fill="#0891B2" class="float-a" />
+    <circle cx="1440" cy="280" r="1.5" fill="#DB2777" class="float-b" />
+    <circle cx="220" cy="790" r="1.5" fill="#059669" class="float-b" />
+    <circle cx="1370" cy="820" r="1.6" fill="#D97706" class="float-a" />
+  </g>
+</svg>
