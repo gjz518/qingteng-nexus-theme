@@ -1,0 +1,62 @@
+{
+  "id": "qingteng-nexus-dark",
+  "label": "青藤 · Qingteng Nexus",
+  "mode": "dark",
+  "seeds": {
+    "background": "#03050D",
+    "foreground": "#F3F6FF",
+    "primary": "#00F0FF",
+    "primaryForeground": "#03050D",
+    "codeForeground": "#67E8F9",
+    "sidebar": "#050814",
+    "card": "#0B1124",
+    "homeGlow": "#00F0FF2E",
+    "border": "#67E8F924",
+    "cardBorder": "#38BDF838",
+    "link": "#38BDF8",
+    "success": "#34D399",
+    "warning": "#F5D061",
+    "error": "#F472B6",
+    "sidebarStrong": "#02040A",
+    "cardStrong": "#0E152B",
+    "borderStrong": "#00F0FF4D",
+    "cardBorderStrong": "#A855F759"
+  },
+  "syntax": {
+    "comment": "#6B7E9E",
+    "punctuation": "#8EA0BD",
+    "property": "#67E8F9",
+    "deleted": "#F472B6",
+    "inserted": "#34D399",
+    "tag": "#00F0FF",
+    "constant": "#F5D061",
+    "number": "#FDE047",
+    "string": "#6EE7B7",
+    "attrName": "#C084FC",
+    "builtin": "#38BDF8",
+    "operator": "#A5B4FC",
+    "variable": "#E2E8F0",
+    "attrValue": "#6EE7B7",
+    "keyword": "#C084FC",
+    "function": "#00F0FF",
+    "className": "#F472B6",
+    "regex": "#FCD34D"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-dark.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/chat-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chatColumn": {
+      "src": "assets/chat-column-dark.svg",
+      "rendering": "auto",
+      "opacity": 0.88
+    }
+  }
+}

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+  <defs>
+    <!-- Prismatic holographic rail gradient matching .qt-card -->
+    <linearGradient id="prismRailL" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0" />
+      <stop offset="16%" stop-color="#00F0FF" stop-opacity="0.34" />
+      <stop offset="44%" stop-color="#A855F7" stop-opacity="0.28" />
+      <stop offset="72%" stop-color="#F472B6" stop-opacity="0.24" />
+      <stop offset="88%" stop-color="#34D399" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="prismRailR" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0" />
+      <stop offset="16%" stop-color="#A855F7" stop-opacity="0.34" />
+      <stop offset="46%" stop-color="#F472B6" stop-opacity="0.26" />
+      <stop offset="74%" stop-color="#F5D061" stop-opacity="0.24" />
+      <stop offset="88%" stop-color="#00F0FF" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beamCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F0FF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="beamViolet" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0" />
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .scan-down {
+      animation: scanDown 11s ease-in-out infinite;
+    }
+    .scan-up {
+      animation: scanUp 15s ease-in-out infinite;
+    }
+    @keyframes scanDown {
+      0% { transform: translateY(-150px); opacity: 0; }
+      15% { opacity: 0.95; }
+      85% { opacity: 0.95; }
+      100% { transform: translateY(1050px); opacity: 0; }
+    }
+    @keyframes scanUp {
+      0% { transform: translateY(1050px); opacity: 0; }
+      15% { opacity: 0.9; }
+      85% { opacity: 0.9; }
+      100% { transform: translateY(-150px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scan-down, .scan-up {
+        animation: none;
+        opacity: 0;
+      }
+    }
+  </style>
+
+  <!-- Left HUD rail with .sci-hud-box corner bracket -->
+  <svg x="0" y="0" width="24" height="1000" viewBox="0 0 24 1000" preserveAspectRatio="xMinYMid slice">
+    <line x1="2" y1="0" x2="2" y2="1000" stroke="url(#prismRailL)" stroke-width="1.3" />
+    <rect x="1.2" y="0" width="1.8" height="130" fill="url(#beamCyan)" class="scan-down" />
+    <!-- Top-left HUD bracket (#00F0FF) -->
+    <path d="M 2 34 V 18 H 16" fill="none" stroke="#00F0FF" stroke-opacity="0.72" stroke-width="1.4" />
+    <g stroke="#00F0FF" stroke-opacity="0.34" stroke-width="1">
+      <line x1="2" y1="220" x2="10" y2="220" />
+      <line x1="2" y1="500" x2="12" y2="500" stroke="#A855F7" />
+      <line x1="2" y1="780" x2="10" y2="780" stroke="#34D399" />
+    </g>
+    <circle cx="2" cy="500" r="2.2" fill="#00F0FF" fill-opacity="0.75" />
+  </svg>
+
+  <!-- Right HUD rail with .sci-hud-box corner bracket -->
+  <svg x="976" y="0" width="24" height="1000" viewBox="0 0 24 1000" preserveAspectRatio="xMaxYMid slice">
+    <line x1="22" y1="0" x2="22" y2="1000" stroke="url(#prismRailR)" stroke-width="1.3" />
+    <rect x="21.2" y="0" width="1.8" height="130" fill="url(#beamViolet)" class="scan-up" />
+    <!-- Bottom-right HUD bracket (#A855F7) -->
+    <path d="M 22 966 V 982 H 8" fill="none" stroke="#A855F7" stroke-opacity="0.75" stroke-width="1.4" />
+    <g stroke="#A855F7" stroke-opacity="0.34" stroke-width="1">
+      <line x1="14" y1="220" x2="22" y2="220" />
+      <line x1="12" y1="500" x2="22" y2="500" stroke="#F472B6" />
+      <line x1="14" y1="780" x2="22" y2="780" stroke="#F5D061" />
+    </g>
+    <circle cx="22" cy="500" r="2.2" fill="#A855F7" fill-opacity="0.75" />
+  </svg>
+</svg>

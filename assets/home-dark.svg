@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <!-- 4 Nebula Orbs matching Qingteng Nexus CSS -->
+    <radialGradient id="orbCyan" cx="22%" cy="18%" r="42%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.22" />
+      <stop offset="48%" stop-color="#3B82F6" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbViolet" cx="76%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.24" />
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbJade" cx="32%" cy="54%" r="34%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.12" />
+      <stop offset="55%" stop-color="#00F0FF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orbGold" cx="56%" cy="32%" r="28%">
+      <stop offset="0%" stop-color="#F5D061" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.34" />
+      <stop offset="48%" stop-color="#A855F7" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Prism leaf gradient (#00F0FF -> #C084FC -> #FDE047) -->
+    <linearGradient id="leafPrism" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="52%" stop-color="#C084FC" />
+      <stop offset="100%" stop-color="#FDE047" />
+    </linearGradient>
+    <linearGradient id="prismRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF" />
+      <stop offset="38%" stop-color="#A855F7" />
+      <stop offset="72%" stop-color="#F472B6" />
+      <stop offset="100%" stop-color="#FDE047" />
+    </linearGradient>
+    <linearGradient id="sineWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0" />
+      <stop offset="25%" stop-color="#00F0FF" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.45" />
+      <stop offset="75%" stop-color="#F472B6" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#F472B6" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Dual-color 48px Horizon Grid (#38BDF8 vertical, #A855F7 horizontal) -->
+    <pattern id="horizonGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="48" stroke="#38BDF8" stroke-opacity="0.09" stroke-width="1" />
+      <line x1="0" y1="0" x2="48" y2="0" stroke="#A855F7" stroke-opacity="0.09" stroke-width="1" />
+    </pattern>
+    <!-- Subtle CRT scanlines -->
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.022" stroke-width="1" />
+    </pattern>
+    <radialGradient id="gridMaskGrad" cx="50%" cy="22%" r="58%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.95" />
+      <stop offset="58%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="gridMask">
+      <rect width="1600" height="900" fill="url(#gridMaskGrad)" />
+    </mask>
+  </defs>
+
+  <style>
+    .orbit-slow {
+      transform-origin: 800px 235px;
+      animation: spinCw 32s linear infinite;
+    }
+    .orbit-med {
+      transform-origin: 800px 235px;
+      animation: spinCcw 20s linear infinite;
+    }
+    .orbit-fast {
+      transform-origin: 800px 235px;
+      animation: spinCw 13s linear infinite;
+    }
+    .core-pulse {
+      animation: corePulse 3.6s ease-in-out infinite;
+    }
+    .grid-drift {
+      animation: gridDrift 14s linear infinite;
+    }
+    .star-a {
+      animation: twinkle 4.5s ease-in-out infinite;
+    }
+    .star-b {
+      animation: twinkle 6.5s ease-in-out 1.8s infinite;
+    }
+    @keyframes spinCw {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    @keyframes spinCcw {
+      from { transform: rotate(360deg); }
+      to { transform: rotate(0deg); }
+    }
+    @keyframes corePulse {
+      0%, 100% { opacity: 0.72; }
+      50% { opacity: 1; }
+    }
+    @keyframes gridDrift {
+      from { transform: translateY(0px); }
+      to { transform: translateY(48px); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.95; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .orbit-slow, .orbit-med, .orbit-fast, .core-pulse, .grid-drift, .star-a, .star-b {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Deep space obsidian canvas -->
+  <rect width="1600" height="900" fill="#03050D" />
+
+  <!-- Drifting dual-color horizon grid -->
+  <g mask="url(#gridMask)">
+    <rect x="0" y="-48" width="1600" height="996" fill="url(#horizonGrid)" class="grid-drift" />
+  </g>
+
+  <!-- Nebula orbs -->
+  <rect width="1600" height="900" fill="url(#orbCyan)" />
+  <rect width="1600" height="900" fill="url(#orbViolet)" />
+  <rect width="1600" height="900" fill="url(#orbJade)" />
+  <rect width="1600" height="900" fill="url(#orbGold)" />
+
+  <!-- Subtle neural starfield constellations on periphery -->
+  <g stroke="#38BDF8" stroke-opacity="0.12" stroke-width="0.9" fill="none">
+    <path d="M 190 150 L 310 215 L 250 325 L 145 275 Z" />
+    <path d="M 310 215 L 430 140" stroke="#A855F7" stroke-opacity="0.14" />
+    <path d="M 1290 165 L 1410 120 L 1465 245 L 1340 295 Z" />
+    <path d="M 1290 165 L 1185 118" stroke="#F472B6" stroke-opacity="0.14" />
+  </g>
+  <g>
+    <circle cx="190" cy="150" r="2" fill="#00F0FF" class="star-a" />
+    <circle cx="310" cy="215" r="2.2" fill="#A855F7" class="star-b" />
+    <circle cx="250" cy="325" r="1.8" fill="#34D399" class="star-a" />
+    <circle cx="430" cy="140" r="1.6" fill="#FDE047" class="star-b" />
+    <circle cx="1290" cy="165" r="2.2" fill="#00F0FF" class="star-b" />
+    <circle cx="1410" cy="120" r="1.9" fill="#F472B6" class="star-a" />
+    <circle cx="1465" cy="245" r="1.8" fill="#A855F7" class="star-b" />
+    <circle cx="1340" cy="295" r="2" fill="#F5D061" class="star-a" />
+  </g>
+
+  <!-- Subtle flagship dual sine waves -->
+  <path d="M 120 430 Q 460 365 800 430 T 1480 430" fill="none" stroke="url(#sineWave)" stroke-width="1.2" opacity="0.65" />
+  <path d="M 120 452 Q 460 508 800 452 T 1480 452" fill="none" stroke="url(#sineWave)" stroke-width="1" opacity="0.4" />
+
+  <!-- Qingteng Nexus Hero Orbital HUD Radar -->
+  <g fill="none">
+    <circle cx="800" cy="235" r="135" fill="url(#coreGlow)" class="core-pulse" />
+
+    <!-- Outer dashed prism orbit (slow cw) -->
+    <g class="orbit-slow">
+      <circle cx="800" cy="235" r="236" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.1" stroke-dasharray="6 14" />
+      <path d="M 800 -1 A 236 236 0 0 1 992 98" stroke="#00F0FF" stroke-opacity="0.82" stroke-width="2" stroke-linecap="round" />
+      <path d="M 800 471 A 236 236 0 0 1 638 408" stroke="#F472B6" stroke-opacity="0.72" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="992" cy="98" r="3.6" fill="#00F0FF" />
+      <circle cx="638" cy="408" r="3.2" fill="#F472B6" />
+    </g>
+
+    <!-- Mid multi-segment orbit (med ccw) -->
+    <g class="orbit-med">
+      <circle cx="800" cy="235" r="184" stroke="#A855F7" stroke-opacity="0.26" stroke-width="1.2" stroke-dasharray="14 22 4 22" />
+      <path d="M 984 235 A 184 184 0 0 1 888 396" stroke="#34D399" stroke-opacity="0.78" stroke-width="1.8" stroke-linecap="round" />
+      <path d="M 616 235 A 184 184 0 0 1 704 78" stroke="#A855F7" stroke-opacity="0.8" stroke-width="1.8" stroke-linecap="round" />
+      <circle cx="800" cy="51" r="3.6" fill="#FDE047" />
+      <circle cx="984" cy="235" r="3.2" fill="#34D399" />
+      <circle cx="616" cy="235" r="3" fill="#A855F7" />
+    </g>
+
+    <!-- Inner fast precision ring (fast cw) -->
+    <g class="orbit-fast">
+      <circle cx="800" cy="235" r="126" stroke="url(#prismRing)" stroke-opacity="0.52" stroke-width="1.4" stroke-dasharray="44 36 16 36" />
+      <circle cx="926" cy="235" r="2.6" fill="#00F0FF" />
+      <circle cx="674" cy="235" r="2.4" fill="#F472B6" />
+    </g>
+
+    <!-- Center core ring -->
+    <circle cx="800" cy="235" r="76" fill="#081024" fill-opacity="0.55" stroke="#00F0FF" stroke-opacity="0.42" stroke-width="1.4" />
+    <circle cx="800" cy="235" r="64" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1" stroke-dasharray="3 6" />
+
+    <!-- Signature Qingteng Leaf Prism Icon -->
+    <g class="core-pulse" transform="translate(800, 235)">
+      <path d="M -14 14 C -14 -8 2 -22 18 -20 C 18 -2 8 16 -14 14 Z" fill="url(#leafPrism)" fill-opacity="0.22" stroke="url(#leafPrism)" stroke-width="2" stroke-linejoin="round" />
+      <path d="M -16 16 C -6 6 4 -4 14 -16" stroke="url(#leafPrism)" stroke-width="1.7" stroke-linecap="round" />
+      <circle cx="15" cy="-17" r="2.4" fill="#FDE047" />
+      <circle cx="-15" cy="15" r="2" fill="#00F0FF" />
+    </g>
+  </g>
+
+  <!-- Subtle CRT scanlines overlay -->
+  <rect width="1600" height="900" fill="url(#scanlines)" />
+</svg>

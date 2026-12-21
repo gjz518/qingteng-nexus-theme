@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="chatCyan" cx="14%" cy="12%" r="48%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.11" />
+      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="chatViolet" cx="88%" cy="18%" r="46%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.12" />
+      <stop offset="55%" stop-color="#F472B6" stop-opacity="0.035" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="chatJade" cx="16%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="chatGold" cx="84%" cy="88%" r="36%">
+      <stop offset="0%" stop-color="#F5D061" stop-opacity="0.065" />
+      <stop offset="100%" stop-color="#03050D" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="chatGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="48" stroke="#38BDF8" stroke-opacity="0.038" stroke-width="1" />
+      <line x1="0" y1="0" x2="48" y2="0" stroke="#A855F7" stroke-opacity="0.038" stroke-width="1" />
+    </pattern>
+    <pattern id="chatScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#FFFFFF" stroke-opacity="0.015" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <style>
+    .float-a {
+      animation: floatA 20s ease-in-out infinite;
+    }
+    .float-b {
+      animation: floatB 26s ease-in-out infinite;
+    }
+    @keyframes floatA {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.35; }
+      50% { transform: translate(10px, -14px); opacity: 0.78; }
+    }
+    @keyframes floatB {
+      0%, 100% { transform: translate(0px, 0px); opacity: 0.3; }
+      50% { transform: translate(-12px, 12px); opacity: 0.72; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .float-a, .float-b {
+        animation: none;
+      }
+    }
+  </style>
+
+  <rect width="1600" height="1000" fill="#03050D" />
+  <rect width="1600" height="1000" fill="url(#chatGrid)" />
+  <rect width="1600" height="1000" fill="url(#chatCyan)" />
+  <rect width="1600" height="1000" fill="url(#chatViolet)" />
+  <rect width="1600" height="1000" fill="url(#chatJade)" />
+  <rect width="1600" height="1000" fill="url(#chatGold)" />
+
+  <!-- Subtle distant orbital arcs -->
+  <g fill="none" stroke-width="1">
+    <circle cx="1510" cy="120" r="290" stroke="#00F0FF" stroke-opacity="0.065" stroke-dasharray="10 20" />
+    <circle cx="90" cy="900" r="260" stroke="#A855F7" stroke-opacity="0.075" stroke-dasharray="8 22" />
+  </g>
+
+  <!-- Ambient starlight nodes -->
+  <g>
+    <circle cx="150" cy="210" r="1.6" fill="#00F0FF" class="float-a" />
+    <circle cx="1440" cy="280" r="1.5" fill="#F472B6" class="float-b" />
+    <circle cx="220" cy="790" r="1.5" fill="#34D399" class="float-b" />
+    <circle cx="1370" cy="820" r="1.6" fill="#F5D061" class="float-a" />
+  </g>
+
+  <rect width="1600" height="1000" fill="url(#chatScan)" />
+</svg>
